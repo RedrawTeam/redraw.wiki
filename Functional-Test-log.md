@@ -1,15 +1,15 @@
 | Functional Test | Test Passing (Y/N) | Explanation/Comments |
 | --- | --- | --- |
 | **Canvas Mouse Interaction** | | |
-| Drag mouse within MP at empty or final MP state: | Y/N | add |
-| Drag mouse within MP at intermediate state: | Y/N | add |
-| Drag mouse outside of MP: | Y/N | add |
+| Drag mouse within MP at empty or final MP state: | Y | Drawing functionality is working as intended currently with the GUI |
+| Drag mouse within MP at intermediate state: | Y | Even during intermediate states the drawing functionality can be done using the GUI |
+| Drag mouse outside of MP: | Y | The mouse should not draw while dragging outside of the MP, which is working as intended |
 | **Seek Forward** | | |
-| Click "seek forward" on empty MP with generate toggle off: | Y/N | add |
-| Click "seek forward" on nonempty MP at intermediate state with generate toggle off: | Y/N | add |
-| Click "seek forward" on nonempty MP at final state with generate toggle off: | Y/N | add |
-| Click "seek forward" on MP at final or empty state with generate toggle on: | Y/N | add |
-| Click "seek forward" on MP at intermediate state with generate toggle on: | Y/N | add |
+| Click "seek forward" on empty MP with generate toggle off: | Y | Nothing is produced while seeking forward as desired |
+| Click "seek forward" on nonempty MP at intermediate state with generate toggle off: | Y | It is passing but won't do anything as intended since generate toggle is off |
+| Click "seek forward" on nonempty MP at final state with generate toggle off: | Y | It is passing but again it won't do anything since generate toggle is off, so this works as intended |
+| Click "seek forward" on MP at final or empty state with generate toggle on: | Y | This is working but currently our next generation state is random and we are currently working on debugging this issue |
+| Click "seek forward" on MP at intermediate state with generate toggle on: | Y | Working accordingly to preliminary prediction model, continuing to integrate with a better learning model |
 | **Continuous Play** | | |
 | Click the continuous play feature with an empty MP and empty MP state and generate toggle off: | Y/N | add |
 | Click on continuous play with a nonempty MP at intermediate MP State with generate toggle off: | Y/N | add |
