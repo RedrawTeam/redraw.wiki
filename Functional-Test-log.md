@@ -41,6 +41,16 @@
 | The vector prediction model is queried via the "seek forward" button as described in seek forward: | Y/N | add |
 | The vector prediction model is queried on a nearly completed circle: | Y/N | add |
 | The vector prediction model is queried on a completed square: | Y/N | add |
+| **Input Domain Boundaries** | | |
+| Can we go all the way back until nothing exists: | Y/N | add |
+| Can you go forward beyond strokes drawn: | Y/N | add |
+| Can you drawn with the min possible line size: | Y/N | add |
+| Can you drawn with the max possible line size: | Y/N | add |
+| **System Robustness tests** | | |
+| Can you draw outside MPP: | Y/N | add |
+| Does it prevent you from uploading wrong image type: | Y/N | add |
+
+
 
 
 
