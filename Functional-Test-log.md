@@ -11,20 +11,20 @@
 | Click "seek forward" on MP at final or empty state with generate toggle on: | Y | This is working but currently our next generation state is random and we are currently working on debugging this issue |
 | Click "seek forward" on MP at intermediate state with generate toggle on: | Y | Working accordingly to preliminary prediction model, continuing to integrate with a better learning model |
 | **Continuous Play** | | |
-| Click the continuous play feature with an empty MP and empty MP state and generate toggle off: | Y/N | add |
-| Click on continuous play with a nonempty MP at intermediate MP State with generate toggle off: | Y/N | add |
-| Click on continuous play with a nonempty MP at a final or intermediate MP State with generate toggle on: | Y/N | add |
-| Click on continuous play with an empty MP state with generate toggle on: | Y/N | add |
-| Click on continuous play during active continuous play: | Y/N | add |
+| Click the continuous play feature with an empty MP and empty MP state and generate toggle off: | Y | Nothing occurs like desired |
+| Click on continuous play with a nonempty MP at intermediate MP State with generate toggle off: | Y | Nothing occurs like desired |
+| Click on continuous play with a nonempty MP at a final or intermediate MP State with generate toggle on: | N | Generates lines according to our prelim model but does so all at once not incrementally and in bursts |
+| Click on continuous play with an empty MP state with generate toggle on: | Y | Does nothing as desired |
+| Click on continuous play during active continuous play: | Y | Stops generation |
 | **Seek Backward** | | |
-| Click the seek backward button in an empty MP state: | Y/N | add |
-| Click the seek backward button in a non-empty MP state: | Y/N | add |
+| Click the seek backward button in an empty MP state: | Y | Does nothing as desired|
+| Click the seek backward button in a non-empty MP state: | Y | Removes last stroke |
 | **Export** | | |
-| Click export button on empty MP state: | Y/N | add |
-| Click export button on nonempty MP state: | Y/N | add |
-| Click export button on nonempty MP state and select "SVG.": | Y/N | add |
-| Click export button on nonempty MP state and select "PDF.": | Y/N | add |
-| Click export button on nonempty MP state and select "PNG.": | Y/N | add |
+| Click export button on empty MP state: | N | Not implemented |
+| Click export button on nonempty MP state: | N | Not implemented |
+| Click export button on nonempty MP state and select "SVG.": | N | Not implemented |
+| Click export button on nonempty MP state and select "PDF.": | N | Not implemented |
+| Click export button on nonempty MP state and select "PNG.": | N | Not implemented |
 | **Process Image** | | |
 | Click the import button on a empty MP panel with generate toggle on: | Y/N | add |
 | On a empty MP panel with the generate toggle off, click the ``Import'' button, invoking processImage(). A nonempty image is submitted via the user's browser: | Y/N | add |
