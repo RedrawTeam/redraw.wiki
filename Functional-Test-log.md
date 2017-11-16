@@ -1,12 +1,47 @@
-| Functional Test | Result |
-| --- | --- |
-| # Canvas Mouse Interaction | List all new or modified files |
-| Drag mouse within MP at empty or final MP state: | Show file differences that haven't been staged |
-| Drag mouse within MP at empty or final MP state: | Show file differences that haven't been staged |
-| Drag mouse within MP at empty or final MP state: | Show file differences that haven't been staged |
-| Drag mouse within MP at empty or final MP state: | Show file differences that haven't been staged |
-| Drag mouse within MP at empty or final MP state: | Show file differences that haven't been staged |
-| Drag mouse within MP at empty or final MP state: | Show file differences that haven't been staged |
-| Drag mouse within MP at empty or final MP state: | Show file differences that haven't been staged |
-| Drag mouse within MP at empty or final MP state: | Show file differences that haven't been staged |
-| Drag mouse within MP at empty or final MP state: | Show file differences that haven't been staged |
+| Functional Test | Test Passing (Y/N) | Explanation/Comments |
+| --- | --- | --- |
+| # Canvas Mouse Interaction | | |
+| Drag mouse within MP at empty or final MP state: | Y/N | add |
+| Drag mouse within MP at intermediate state: | Y/N | add |
+| Drag mouse outside of MP: | Y/N | add |
+| # Seek Forward | | |
+| Click "seek forward" on empty MP with generate toggle off: | Y/N | add |
+| Click "seek forward" on nonempty MP at intermediate state with generate toggle off: | Y/N | add |
+| Click "seek forward" on nonempty MP at final state with generate toggle off: | Y/N | add |
+| Click "seek forward" on MP at final or empty state with generate toggle on: | Y/N | add |
+| Click "seek forward" on MP at intermediate state with generate toggle on: | Y/N | add |
+| # Continuous Play | | |
+| Click the continuous play feature with an empty MP and empty MP state and generate toggle off: | Y/N | add |
+| Click on continuous play with a nonempty MP at intermediate MP State with generate toggle off: | Y/N | add |
+| Click on continuous play with a nonempty MP at a final or intermediate MP State with generate toggle on: | Y/N | add |
+| Click on continuous play with an empty MP state with generate toggle on: | Y/N | add |
+| Click on continuous play during active continuous play: | Y/N | add |
+| # Seek Backward | | |
+| Click the seek backward button in an empty MP state: | Y/N | add |
+| Click the seek backward button in a non-empty MP state: | Y/N | add |
+| # Export | | |
+| Click export button on empty MP state: | Y/N | add |
+| Click export button on nonempty MP state: | Y/N | add |
+| Click export button on nonempty MP state and select "SVG.": | Y/N | add |
+| Click export button on nonempty MP state and select "PDF.": | Y/N | add |
+| Click export button on nonempty MP state and select "PNG.": | Y/N | add |
+| # Process Image | | |
+| Click the import button on a empty MP panel with generate toggle on: | Y/N | add |
+| On a empty MP panel with the generate toggle off, click the ``Import'' button, invoking processImage(). A nonempty image is submitted via the user's browser: | Y/N | add |
+| On a non-empty MP panel with the generate toggle off, click the "Import" button and submit a nonempty image: | Y/N | add |
+| # Image Decomposition - Load Model | | |
+| The site is loaded and the image decomposition model is compiled following the loading of the MP: | Y/N | add |
+| # Image to Tensor | | |
+| A user imports an image in the PNG, JPEG, GIF (static), TIFF (single-layer), or BMP formats: | Y/N | add |
+| A user imports an invalid image. e.g. The image has corrupt data or is of the wrong format for its filetype: | Y/N | add |
+| Continuously Click seekForward() on the MP panel: | Y/N | add |
+| # Vector Prediction - Load Model | | |
+| The site is loaded, and after the MP state is loaded, the vector prediction model is loaded: | Y/N | add |
+| # Next Stroke | | |
+| The vector prediction model is queried via the "seek forward" button as described in seek forward: | Y/N | add |
+| The vector prediction model is queried on a nearly completed circle: | Y/N | add |
+| The vector prediction model is queried on a completed square: | Y/N | add |
+
+
+
+
