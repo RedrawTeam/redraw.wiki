@@ -27,28 +27,28 @@
 | Click export button on nonempty MP state and select "PNG.": | F | Not implemented |
 | **Process Image** | | |
 | Click the import button on a empty MP panel with generate toggle on: | F | Not implemented |
-| On a empty MP panel with the generate toggle off, click the ``Import'' button, invoking processImage(). A nonempty image is submitted via the user's browser: | P | imports image nothing occurs |
-| On a non-empty MP panel with the generate toggle off, click the "Import" button and submit a nonempty image: | Y/N | add |
+| On a empty MP panel with the generate toggle off, click the ``Import'' button, invoking processImage(). A nonempty image is submitted via the user's browser: | P | Does nothing as desired |
+| On a non-empty MP panel with the generate toggle off, click the "Import" button and submit a nonempty image: | P | Image uploaded as desired |
 | **Image Decomposition - Load Model** | | |
-| The site is loaded and the image decomposition model is compiled following the loading of the MP: | Y/N | add |
+| The site is loaded and the image decomposition model is compiled following the loading of the MP: | F | Not implemented |
 | **Image to Tensor** | | |
-| A user imports an image in the PNG, JPEG, GIF (static), TIFF (single-layer), or BMP formats: | Y/N | add |
-| A user imports an invalid image. e.g. The image has corrupt data or is of the wrong format for its filetype: | Y/N | add |
-| Continuously Click seekForward() on the MP panel: | Y/N | add |
+| A user imports an image in the PNG, JPEG, GIF (static), TIFF (single-layer), or BMP formats: | P | uploaded properly |
+| A user imports an invalid image. e.g. The image has corrupt data or is of the wrong format for its filetype: | F | Not implemented yet |
+| Continuously Click seekForward() on the MP panel: | P | Keeps generating |
 | **Vector Prediction - Load Model** | | |
-| The site is loaded, and after the MP state is loaded, the vector prediction model is loaded: | Y/N | add |
+| The site is loaded, and after the MP state is loaded, the vector prediction model is loaded: | P | Prelim model loded |
 | **Next Stroke** | | |
-| The vector prediction model is queried via the "seek forward" button as described in seek forward: | Y/N | add |
-| The vector prediction model is queried on a nearly completed circle: | Y/N | add |
-| The vector prediction model is queried on a completed square: | Y/N | add |
+| The vector prediction model is queried via the "seek forward" button as described in seek forward: | P | Prelim model queried |
+| The vector prediction model is queried on a nearly completed circle: | F | Prelim Model Fails |
+| The vector prediction model is queried on a completed square: | F | Prelim Model Fails |
 | **Input Domain Boundaries** | | |
-| Can we go all the way back until nothing exists: | Y/N | add |
-| Can you go forward beyond strokes drawn: | Y/N | add |
-| Can you drawn with the min possible line size: | Y/N | add |
-| Can you drawn with the max possible line size: | Y/N | add |
+| Can we go all the way back until nothing exists: | P | Goes until nothing exists |
+| Can you go forward beyond strokes drawn: | P| Generative model works |
+| Can you drawn with the min possible line size: | P | Slider works |
+| Can you drawn with the max possible line size: | P | Slider works |
 | **System Robustness tests** | | |
-| Can you draw outside MPP: | N | Ensures that MP handles invalid input |
-| Does it prevent you from uploading wrong image type: | Y | add |
+| Can you draw outside MPP: | P | Ensures that MP handles invalid input |
+| Does it prevent you from uploading wrong image type: | P | Can only upload certain formats |
 
 
 
