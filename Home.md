@@ -1,1 +1,1 @@
-Welcome to the redraw wiki!
+Welcome to the ReDRAW Wiki!
