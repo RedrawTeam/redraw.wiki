@@ -21,9 +21,9 @@
 | Click the seek backward button in an empty MP state: | P | Does nothing as desired|
 | Click the seek backward button in a non-empty MP state: | P | Removes last stroke |
 | **Export** | | |
-| Click export button on empty MP state: | F | Not implemented |
-| Click export button on nonempty MP state: | F | Not implemented |
-| Click export button on nonempty MP state and select "SVG.": | P | Download current state as .png file to /Downloads folder. |
+| Click export button on empty MP state: | P |Waring issued, no download initiated. |
+| Click export button on nonempty MP state: | P | Image exported to downloads folder |
+
 | **Process Image** | | |
 | On a non-empty MP panel with the generate toggle off, click the "Import" button and submit a valid nonempty image: | P | Image uploaded, vectorized, and displayed on canvas at final state as desired |
 | On a non-empty MP panel with the generate toggle off, click the "Import" button and submit an invalid nonempty image (i.e pdf file): | P | Such files not selectable and therefore not uploaded |
@@ -40,7 +40,6 @@
 | **System Robustness tests** | | |
 | Can you draw outside MPP: | P | Ensures that MP handles invalid input |
 | Does it prevent you from uploading wrong image type: | P | Can only upload certain formats |
-
 
 
 
