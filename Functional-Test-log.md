@@ -23,11 +23,9 @@
 | **Export** | | |
 | Click export button on empty MP state: | P | Waring issued, no download initiated. |
 | Click export button on nonempty MP state: | P | Image exported to downloads folder |
-
 | **Process Image** | | |
 | On a non-empty MP panel with the generate toggle off, click the "Import" button and submit a valid nonempty image: | P | Image uploaded, vectorized, and displayed on canvas at final state as desired |
 | On a non-empty MP panel with the generate toggle off, click the "Import" button and submit an invalid nonempty image (i.e pdf file): | P | Such files not selectable and therefore not uploaded |
-
 | **Vector Prediction - Load Model** | | |
 | The site is loaded, and after the MP state is loaded, the vector prediction model is loaded: | P | Prelim model loded |
 | **Next Stroke** | | |
