@@ -38,6 +38,51 @@
 | **System Robustness tests** | | |
 | Can you draw outside MPP: | P | Ensures that MP handles invalid input |
 | Does it prevent you from uploading wrong image type: | P | Can only upload certain formats |
+| **Trash** | | |
+| Does it erase a drawn line segment: | P | Clears lines drawn into MP |
+| Does it erase an uploaded image: | P | Clears the uploaded image |
+| **Rotate Mode** | | |
+| Does it rotate a drawn image: | P | Rotates drawn image 90 degrees |
+| Does it rotate an uploaded image: | P | Rotates uploaded image 90 degrees |	
+| Does it rotate an already rotated image: | P | Rotates uploaded image total 180 degrees |
+| **Jackson Pollock Mode** | | |
+| Does it generate a splatter like art style: | P | Adds iconic splatters|
+| **Andy Warhol Mode** | | |
+| Does it produce famous different color grid style on drawn lines: | P | Mimics famous soup can image|
+| **Color Dripper Mode** | | |
+| Does it get the closest clicked color: | P | Updates color slider value to closest clicked color|
+| **Mirror Mode** | | |
+| Does it mirror an image horizontally: | P | Mirrors it horizontally|
+| Does it mirror an image vertically: | P | Mirrors it vertically|
+| Does it mirror an image both directions: | P | Mirrors it both|
+| **Shape** | | |
+| Does it add a square: | P | Adds a square|
+| Does it add a circle: | P | Adds a circle|
+| Does it add a triangle: | P | Adds a triangle|
+| Does it add a rhombus : | P | Adds a rhombus|
+| Does it add a star: | P | Adds a star|
+| **Line color** | | |
+| Does it set line color to red: | P | Sets line color to red|
+| Does it set line color to green: | P | Sets line color to green|
+| Does it set line color to blue: | P | Sets line color to blue|
+| Does it set line color to white: | P | Sets line color to black when all line colors set to min value|
+| Does it set line color to yellow: | P | Sets line color to yellow when red and green colors set to max value|
+| Does it set line color to teal: | P | Sets line color to teal when blue and green set to max value |
+| Does it set line color to purple: | P | Sets line color to purple when red and blue set to max value |
+| **Save Image** | | |
+| Does it allow two image states to be saved: | P | Allows going back and forth between two image states |
+| Does it allow six image states to be saved: | P | Allows going back and forth between six image states |
+| Does it allow six image states to be saved and then exported: | P | Allows going back and forth between six image states to download images|
+| **Eraser Mode** | | |
+| Does it allow removing of line segments | P | Allows removing of line segments |
+| Does it allow removing of line segments to be retrieved by going backwards | P | Allows retrieval of line segments |
+| **Fill Mode** | | |
+| Can it fill a circle we drawn| P | Fills drawn in circle |
+| Can it fill a triangle we drawn| P | Fills drawn in triangle |
+| Can it fill a square we drawn| P | Fills drawn in square |
+| **State** | | |
+| Can it go back and forth states drawn| P | Allows user to slide between states |
+
 
 
 
